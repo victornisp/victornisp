@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hola, soy Víctor 👋
 
-<!--
-**victornisp/victornisp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical builder que aprendió a arquitectar y desplegar software en
+producción dirigiendo agentes de IA (Claude Code), en vez de seguir
+una formación clásica de ingeniería.
 
-Here are some ideas to get you started:
+**Lo que he construido:**
+- Arquitecté y desplegué a producción un CRM interno (CRMAX) y una
+  app pública de salud — infraestructura cloud, base de datos,
+  seguridad y dominios propios, de extremo a extremo.
+- 🔗 [medapp.aegisx.cl](https://medapp.aegisx.cl)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** TypeScript · PostgreSQL/Supabase · Cloudflare Workers ·
+Row Level Security · Git
+
+**Actualmente:** completando el Google Cybersecurity Certificate
+(ruta hacia CompTIA Security+).
+
+📫 [LinkedIn](https://linkedin.com/in/vinahu-separ-2y7)
